@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hamid Karim | AI/ML Engineer &amp; Full-Stack Developer</title>
+  <meta name="description" content="Hamid Karim: AI/ML engineer, Python and full-stack developer, and digital marketer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Set the theme before the page draws, so it never flashes the wrong colours
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var theme = saved || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Floating background shapes -->
+  <div class="bg-shapes" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="grid-lines"></span>
+  </div>
+
+  <!-- Navigation -->
+  <header class="nav">
+    <a href="#home" class="logo">HAMID KARIM<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="nav-btn">Contact</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch between dark and light theme" title="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p class="tag">Hello, I'm</p>
+      <h1><span class="gradient">HAMID KARIM</span></h1>
+      <p class="role">
+        <span class="mono">&gt;</span>
+        <span id="typed">AI/ML Engineer</span><span class="caret" aria-hidden="true"></span>
+      </p>
+      <p class="sub">I build intelligent products end to end: machine learning models in Python, the backend that serves them, the frontend people use, and the marketing that brings them users.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">See my projects</a>
+        <a href="mailto:hamidkarim5582@gmail.com" class="btn btn-ghost">Hire me</a>
+      </div>
+    </div>
+
+    <div class="hero-3d" id="hero3d" aria-hidden="true">
+      <span class="chip chip-1">Python</span>
+      <span class="chip chip-2">Machine Learning</span>
+      <span class="chip chip-3">Full-Stack</span>
+      <span class="chip chip-4">Marketing</span>
+      <p class="drag-hint">Move · Drag · Click</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="about-card">
+      <p class="tag">About me</p>
+      <h2>Code, data and growth in one person.</h2>
+      <p>I'm Hamid, a developer who works across the whole product. I train and deploy machine learning models, write clean Python, build fast web apps on both the frontend and backend, and use marketing to get those products in front of the right people.</p>
+      <p>Because I understand both the technology and the audience, I can take an idea from a dataset to a launched product that people actually use.</p>
+      <div class="pillars">
+        <div><span class="pill-icon">🧠</span><strong>AI / ML</strong><span>Models that learn</span></div>
+        <div><span class="pill-icon">💻</span><strong>Full-Stack</strong><span>Apps that ship</span></div>
+        <div><span class="pill-icon">📈</span><strong>Marketing</strong><span>Products that grow</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <p class="tag">Toolkit</p>
+    <h2>Skills &amp; technologies</h2>
+
+    <div class="skill-grid">
+      <article class="skill-card">
+        <div class="skill-head"><span class="skill-icon">🐍</span><h3>Python</h3></div>
+        <ul class="chips">
+          <li>Python 3</li><li>NumPy</li><li>Pandas</li><li>Automation</li><li>Web scraping</li><li>Scripting</li>
+        </ul>
+      </article>
+
+      <article class="skill-card">
+        <div class="skill-head"><span class="skill-icon">🤖</span><h3>AI / Machine Learning</h3></div>
+        <ul class="chips">
+          <li>Scikit-learn</li><li>TensorFlow</li><li>PyTorch</li><li>Deep Learning</li><li>NLP</li><li>LLMs &amp; GenAI</li><li>Computer Vision</li>
+        </ul>
+      </article>
+
+      <article class="skill-card">
+        <div class="skill-head"><span class="skill-icon">🎨</span><h3>Frontend</h3></div>
+        <ul class="chips">
+          <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Responsive design</li><li>Three.js</li>
+        </ul>
+      </article>
+
+      <article class="skill-card">
+        <div class="skill-head"><span class="skill-icon">⚙️</span><h3>Backend</h3></div>
+        <ul class="chips">
+          <li>Django</li><li>Flask</li><li>FastAPI</li><li>Node.js</li><li>REST APIs</li><li>SQL</li><li>MongoDB</li>
+        </ul>
+      </article>
+
+      <article class="skill-card">
+        <div class="skill-head"><span class="skill-icon">📣</span><h3>Marketing</h3></div>
+        <ul class="chips">
+          <li>Digital marketing</li><li>SEO</li><li>Social media</li><li>Content strategy</li><li>Paid ads</li><li>Analytics</li>
+        </ul>
+      </article>
+
+      <article class="skill-card highlight">
+        <div class="skill-head"><span class="skill-icon">🚀</span><h3>The combination</h3></div>
+        <p>Most developers stop at the code. I can also position the product, reach the audience and read the data to improve it.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <p class="tag">What I do</p>
+    <h2>How I can help</h2>
+
+    <div class="services">
+      <article class="service">
+        <span class="num">01</span>
+        <h3>AI &amp; ML solutions</h3>
+        <p>Predictive models, chatbots, recommendation systems and AI features built into your product.</p>
+      </article>
+      <article class="service">
+        <span class="num">02</span>
+        <h3>Web development</h3>
+        <p>Fast, responsive websites and web apps, from the user interface to the API and database.</p>
+      </article>
+      <article class="service">
+        <span class="num">03</span>
+        <h3>Python automation</h3>
+        <p>Scripts and tools that remove repetitive work: data processing, scraping, reports and integrations.</p>
+      </article>
+      <article class="service">
+        <span class="num">04</span>
+        <h3>Digital marketing</h3>
+        <p>SEO, social media and campaigns backed by data, so the right people find what you build.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <p class="tag">Selected work</p>
+    <h2>Projects</h2>
+
+    <!-- Replace these example projects with your own: change the title, text, tags and the GitHub/demo links. -->
+    <div class="grid">
+      <article class="card">
+        <div class="card-inner">
+          <div class="card-top c1"><span class="mono">model.fit()</span></div>
+          <div class="card-info">
+            <h3>ML Prediction Model</h3>
+            <p>A machine learning model that learns from historical data to make accurate predictions.</p>
+            <ul class="tags"><li>Python</li><li>Scikit-learn</li><li>Pandas</li></ul>
+            <div class="links"><a href="#">GitHub →</a><a href="#">Live demo →</a></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-inner">
+          <div class="card-top c2"><span class="mono">chat.ask()</span></div>
+          <div class="card-info">
+            <h3>AI Chatbot</h3>
+            <p>A conversational assistant powered by a large language model, with a clean web interface.</p>
+            <ul class="tags"><li>LLM</li><li>FastAPI</li><li>React</li></ul>
+            <div class="links"><a href="#">GitHub →</a><a href="#">Live demo →</a></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-inner">
+          <div class="card-top c3"><span class="mono">GET /api</span></div>
+          <div class="card-info">
+            <h3>Full-Stack Web App</h3>
+            <p>A complete web application with user accounts, a REST API and a database.</p>
+            <ul class="tags"><li>Django</li><li>JavaScript</li><li>SQL</li></ul>
+            <div class="links"><a href="#">GitHub →</a><a href="#">Live demo →</a></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-inner">
+          <div class="card-top c4"><span class="mono">growth++</span></div>
+          <div class="card-info">
+            <h3>Marketing Campaign</h3>
+            <p>A data-driven campaign using SEO, social media and analytics to grow reach and conversions.</p>
+            <ul class="tags"><li>SEO</li><li>Social media</li><li>Analytics</li></ul>
+            <div class="links"><a href="#">Case study →</a></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <p class="tag">Get in touch</p>
+    <h2>Let's build something smart together.</h2>
+    <p class="sub">Have a project, a job opportunity or just a question? My inbox is open.</p>
+    <a href="mailto:hamidkarim5582@gmail.com" class="btn btn-primary email-btn">hamidkarim5582@gmail.com</a>
+    <button class="copy-btn" id="copyEmail" type="button">Copy email</button>
+    <!-- Add your profile links in the href="#" below -->
+    <div class="socials">
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Kaggle</a>
+      <a href="#">Instagram</a>
+    </div>
+  </section>
+
+  <footer>© <span id="year">2026</span> Hamid Karim. All rights reserved.</footer>
+
+  <!-- Small page scripts: typing effect, copy email, reveal on scroll -->
+  <script>
+    // Dark / light theme toggle
+    const themeBtn = document.getElementById("themeToggle");
+    themeBtn.addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("theme", next);
+      window.dispatchEvent(new CustomEvent("themechange", { detail: next }));
+    });
+
+    // Typing effect for roles
+    const roles = ["AI/ML Engineer", "Python Developer", "Full-Stack Developer", "Digital Marketer"];
+    const typed = document.getElementById("typed");
+    let r = 0, c = roles[0].length, deleting = true;
+    function tick() {
+      const word = roles[r];
+      if (deleting) {
+        c--;
+        if (c === 0) { deleting = false; r = (r + 1) % roles.length; }
+      } else {
+        c++;
+        if (c === roles[r].length) { deleting = true; typed.textContent = roles[r]; return setTimeout(tick, 1800); }
+      }
+      typed.textContent = roles[r].slice(0, c) || " ";
+      setTimeout(tick, deleting ? 45 : 85);
+    }
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setTimeout(tick, 1800);
+
+    // Copy email
+    const copyBtn = document.getElementById("copyEmail");
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("hamidkarim5582@gmail.com");
+        copyBtn.textContent = "Copied!";
+      } catch { copyBtn.textContent = "hamidkarim5582@gmail.com"; }
+      setTimeout(() => (copyBtn.textContent = "Copy email"), 2000);
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Reveal sections as you scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("visible"); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".section, .skill-card, .service, .card").forEach((el) => {
+      el.classList.add("reveal");
+      io.observe(el);
+    });
+  </script>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+    }
+  }
+  </script>
+  <script type="module">
+// Interactive 3D neural network (Three.js)
+// Rotates on its own, leans toward the cursor, spins when dragged, and fires a burst of signals on click.
+import * as THREE from "three";
+
+const box = document.getElementById("hero3d");
+
+// ---------- Renderer, scene, camera ----------
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+box.prepend(renderer.domElement);
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 100);
+camera.position.set(0, 0, 11);
+
+const net = new THREE.Group();
+scene.add(net);
+
+// ---------- Build the layers ----------
+const layerSizes = [4, 7, 9, 7, 3];
+const layerColors = [0x5ec8d8, 0x6fb0d8, 0x7c9be0, 0x7a88f0, 0x8f9bff];
+const spacingX = 1.6;
+const layers = [];
+const halos = [];
+
+const nodeGeo = new THREE.SphereGeometry(0.13, 24, 24);
+const haloGeo = new THREE.SphereGeometry(0.26, 16, 16);
+
+layerSizes.forEach((size, li) => {
+  const x = (li - (layerSizes.length - 1) / 2) * spacingX;
+  const nodes = [];
+  for (let i = 0; i < size; i++) {
+    // arrange each layer as a ring so the network looks 3D
+    const a = (i / size) * Math.PI * 2;
+    const radius = 0.35 * size;
+    const pos = new THREE.Vector3(x, Math.cos(a) * radius, Math.sin(a) * radius);
+
+    const node = new THREE.Mesh(nodeGeo, new THREE.MeshBasicMaterial({ color: layerColors[li] }));
+    node.position.copy(pos);
+    const halo = new THREE.Mesh(
+      haloGeo,
+      new THREE.MeshBasicMaterial({ color: layerColors[li], transparent: true, opacity: 0.18, blending: THREE.AdditiveBlending, depthWrite: false })
+    );
+    node.add(halo);
+    halos.push(halo.material);
+    net.add(node);
+    nodes.push({ mesh: node, halo, pos, glow: 0 });
+  }
+  layers.push(nodes);
+});
+
+// ---------- Connections between layers ----------
+const edges = [];
+const linePositions = [];
+const lineColors = [];
+for (let li = 0; li < layers.length - 1; li++) {
+  const cA = new THREE.Color(layerColors[li]);
+  const cB = new THREE.Color(layerColors[li + 1]);
+  layers[li].forEach((a) => {
+    layers[li + 1].forEach((b) => {
+      edges.push({ from: a, to: b, layer: li });
+      linePositions.push(a.pos.x, a.pos.y, a.pos.z, b.pos.x, b.pos.y, b.pos.z);
+      lineColors.push(cA.r, cA.g, cA.b, cB.r, cB.g, cB.b);
+    });
+  });
+}
+const lineGeo = new THREE.BufferGeometry();
+lineGeo.setAttribute("position", new THREE.Float32BufferAttribute(linePositions, 3));
+lineGeo.setAttribute("color", new THREE.Float32BufferAttribute(lineColors, 3));
+const lineMat = new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, opacity: 0.16, blending: THREE.AdditiveBlending, depthWrite: false });
+net.add(new THREE.LineSegments(lineGeo, lineMat));
+
+// ---------- Signals that travel along the connections ----------
+const signalGeo = new THREE.SphereGeometry(0.06, 12, 12);
+const signalMat = new THREE.MeshBasicMaterial({ color: 0xffffff });
+const signals = [];
+const pool = [];
+function fire(edge) {
+  const mesh = pool.pop() || new THREE.Mesh(signalGeo, signalMat);
+  mesh.visible = true;
+  net.add(mesh);
+  signals.push({ edge, t: 0, speed: 0.9 + Math.random() * 0.8, mesh });
+}
+function fireFromLayer(li, n) {
+  const candidates = edges.filter((e) => e.layer === li);
+  for (let i = 0; i < n; i++) fire(candidates[(Math.random() * candidates.length) | 0]);
+}
+
+// ---------- Background particles ----------
+const count = 300;
+const pts = new Float32Array(count * 3);
+for (let i = 0; i < count; i++) {
+  pts[i * 3] = (Math.random() - 0.5) * 16;
+  pts[i * 3 + 1] = (Math.random() - 0.5) * 10;
+  pts[i * 3 + 2] = (Math.random() - 0.5) * 8 - 3;
+}
+const pGeo = new THREE.BufferGeometry();
+pGeo.setAttribute("position", new THREE.BufferAttribute(pts, 3));
+const particleMat = new THREE.PointsMaterial({ color: 0x9aa6c0, size: 0.03, transparent: true, opacity: 0.4 });
+const particles = new THREE.Points(pGeo, particleMat);
+scene.add(particles);
+
+// ---------- Theme colours ----------
+// Glow (additive blending) only works on a dark background, so light mode uses normal blending and darker tones.
+let haloBase = 0.18;
+function applyTheme(theme) {
+  const light = theme === "light";
+  const blend = light ? THREE.NormalBlending : THREE.AdditiveBlending;
+  lineMat.blending = blend;
+  lineMat.opacity = light ? 0.28 : 0.16;
+  lineMat.needsUpdate = true;
+  haloBase = light ? 0.12 : 0.18;
+  halos.forEach((m) => { m.blending = blend; m.needsUpdate = true; });
+  signalMat.color.set(light ? 0x2a3170 : 0xffffff);
+  particleMat.color.set(light ? 0x5c6175 : 0x9aa6c0);
+  particleMat.opacity = light ? 0.35 : 0.4;
+}
+applyTheme(document.documentElement.getAttribute("data-theme"));
+window.addEventListener("themechange", (e) => applyTheme(e.detail));
+
+// ---------- Interaction ----------
+let mouseX = 0, mouseY = 0;
+let dragX = 0, dragY = 0, velX = 0, velY = 0;
+let dragging = false, lastX = 0, lastY = 0;
+let pulse = 0;
+
+window.addEventListener("pointermove", (e) => {
+  mouseX = (e.clientX / window.innerWidth) * 2 - 1;
+  mouseY = (e.clientY / window.innerHeight) * 2 - 1;
+  if (!dragging) return;
+  velY = (e.clientX - lastX) * 0.01;
+  velX = (e.clientY - lastY) * 0.01;
+  lastX = e.clientX;
+  lastY = e.clientY;
+});
+box.addEventListener("pointerdown", (e) => {
+  dragging = true;
+  lastX = e.clientX;
+  lastY = e.clientY;
+  box.classList.add("dragging");
+});
+window.addEventListener("pointerup", () => {
+  dragging = false;
+  box.classList.remove("dragging");
+});
+box.addEventListener("click", () => {
+  pulse = 1;
+  fireFromLayer(0, 24); // a burst of "thinking"
+});
+
+// ---------- Resize ----------
+function resize() {
+  const w = box.clientWidth, h = box.clientHeight;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.position.z = w < 500 ? 14 : 11;
+  camera.updateProjectionMatrix();
+}
+window.addEventListener("resize", resize);
+resize();
+
+// ---------- Animation loop ----------
+const clock = new THREE.Clock();
+let spawnTimer = 0;
+
+function animate() {
+  const dt = Math.min(clock.getDelta(), 0.05);
+  const t = clock.elapsedTime;
+  const scroll = window.scrollY * 0.002;
+
+  // drag spin with momentum
+  dragX += velX;
+  dragY += velY;
+  if (!dragging) { velX *= 0.95; velY *= 0.95; }
+
+  net.rotation.y = t * 0.2 + dragY + mouseX * 0.4;
+  net.rotation.x = 0.25 + dragX + mouseY * 0.25 + scroll;
+  net.position.y = Math.sin(t * 1.1) * 0.15;
+
+  pulse *= 0.92;
+  net.scale.setScalar(1 + Math.sin(pulse * Math.PI) * 0.1);
+
+  // spawn steady signals from the input layer
+  spawnTimer += dt;
+  if (spawnTimer > 0.12) { spawnTimer = 0; fireFromLayer(0, 1); }
+
+  // move signals; when one arrives, light the node and pass it on
+  for (let i = signals.length - 1; i >= 0; i--) {
+    const s = signals[i];
+    s.t += dt * s.speed;
+    if (s.t >= 1) {
+      const target = s.edge.to;
+      target.glow = 1;
+      const next = s.edge.layer + 1;
+      if (next < layers.length - 1 && Math.random() < 0.75) {
+        const outs = edges.filter((e) => e.from === target);
+        fire(outs[(Math.random() * outs.length) | 0]);
+      }
+      s.mesh.visible = false;
+      net.remove(s.mesh);
+      pool.push(s.mesh);
+      signals.splice(i, 1);
+      continue;
+    }
+    s.mesh.position.lerpVectors(s.edge.from.pos, s.edge.to.pos, s.t);
+  }
+
+  // node glow fades out
+  layers.forEach((nodes) => nodes.forEach((n) => {
+    n.glow *= 0.93;
+    n.mesh.scale.setScalar(1 + n.glow * 0.6);
+    n.halo.material.opacity = haloBase + n.glow * 0.5;
+  }));
+
+  particles.rotation.y = t * 0.02;
+
+  renderer.render(scene, camera);
+  requestAnimationFrame(animate);
+}
+animate();
+  </script>
+</body>
+</html>
